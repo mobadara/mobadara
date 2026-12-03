@@ -1,47 +1,44 @@
+<div align="center">
+
 # Muyiwa Obadara
 
-Machine Learning Engineer | AI Solutions Architect | MLOps Specialist | Mentor
+### AI Engineer · Forward Deployed Engineer
 
-![Profile Views](https://komarev.com/ghpvc/?username=mobadara&color=blue)
-![GitHub followers](https://img.shields.io/github/followers/mobadara?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/mobadara?style=social)
+Building and deploying AI systems that solve real problems for real users, from the first conversation to production.
 
----
-
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?logo=microsoft-sql-server&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=power-bi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white)
-![Azure ML](https://img.shields.io/badge/Azure%20ML-0078D4?logo=microsoft-azure&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mobadara.dev-4169E1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mobadara.dev)
+[![Email](https://img.shields.io/badge/Email-contact@mobadara.dev-FFD700?style=for-the-badge&logo=gmail&logoColor=black)](mailto:contact@mobadara.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-obadara--m-4169E1?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/obadara-m)
+[![X](https://img.shields.io/badge/X-@m__obadara-FFD700?style=for-the-badge&logo=x&logoColor=black)](https://x.com/m_obadara)
 
 ---
 
-## 🚀 About Me
+## Competencies
 
-I am a Machine Learning Engineer who loves to build highly scalable solutions using AI that provide tangible benefits for organizations. I use MLOps practices to put models into production and guide others to develop AI applications. I assist companies and sectors to address intricate issues through intelligent and data-centric approaches.
-
-## 💼 What I Do
-
-- **AI/ML Engineering** — Design and deploy machine learning models in production
-- **MLOps** — Build scalable pipelines and infrastructure for ML systems
-- **Mentorship** — Guide professionals in AI and machine learning development
-- **Open Source** — Contribute tools that make ML accessible
-
-
-## 🔗 Connect & Learn More
-
-- **[Portfolio](https://mobadara.dev)** — Explore my work and use the chatbot to learn more or contact me
-- **[Projects](https://mobadara.dev/projects)** — View featured ML projects
-- **[LinkedIn](https://linkedin.com/in/obadara-m)** — Professional network
-- **[X](https://x.com/m_obadara)** — Latest updates and insights
+**LLM Applications** · **Backend & APIs** · **Cloud & Deployment** · **Applied Machine Learning** · **Technical Communication**
 
 ---
 
-Let's build something impactful together. Feel free to reach out through my portfolio chatbot or connect on LinkedIn.
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-4169E1?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD700?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-FFD700?style=flat-square&logo=fastapi&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-4169E1?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-FFD700?style=flat-square&logo=huggingface&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-4169E1?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-FFD700?style=flat-square&logo=docker&logoColor=black)
+
+---
+
+## GitHub Stats
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mobadara&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FFD700&icon_color=4169E1&text_color=c9d1d9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobadara&layout=compact&hide_border=true&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9" alt="Top languages" />
+
+---
+
+*Open to AI Engineering and Forward Deployed Engineering roles. Let's talk: [contact@mobadara.dev](mailto:contact@mobadara.dev)*
+
+</div>
