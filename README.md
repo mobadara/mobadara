@@ -1,8 +1,34 @@
 <div align="center">
 
-# Muyiwa Obadara
+<!-- Header Banner (Navy Blue #0A192F background with Gold #D4AF37 text) -->
+<img src="https://vercel.app" width="100%" alt="Muyiwa Obadara - Software Engineer" />
 
-### AI Engineer · Forward Deployed Engineer
+<br/>
+
+<!-- Gold Accent Divider -->
+<img src="https://shields.io" alt="Software Engineer Badge" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center">
+      <h3><ins>✨ About Me</ins></h3>
+      <p>
+        Hi, I'm <b>Muyiwa Obadara</b> — a passionate <b>Software Engineer</b> focused on building clean, scalable, and impactful software solutions.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Footer Wave -->
+<img src="https://vercel.app" width="100%" alt="Footer Wave" />
+
+</div>
+
+
 
 Building and deploying AI systems that solve real problems for real users, from the first conversation to production.
 
