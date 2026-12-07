@@ -1,0 +1,41 @@
+name: Update GitHub Stats SVGs
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Stats & Languages SVGs
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: default
+          UTC_OFFSET: 1
+
+      - name: Generate Contribution Streak SVG
+        run: |
+          mkdir -p profile-summary-card-output
+          curl -fsSL "https://github-readme-streak-stats.herokuapp.com/?user=${{ github.repository_owner }}&theme=dark&background=0A192F&border=D4AF37&ring=D4AF37&fire=4169E1&currStreakLabel=D4AF37&sideNums=E6F1FF&currStreakNum=E6F1FF&sideLabels=E6F1FF&dates=8892B0" \
+            -o profile-summary-card-output/streak.svg || true
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add profile-summary-card-output/
+          git diff --staged --quiet || git commit -m 'chore: update daily GitHub stats SVGs'
+          git push
