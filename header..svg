@@ -1,1 +1,75 @@
+<svg width="850" height="210" viewBox="0 0 850 210" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      fill: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+    .badge-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #D4AF37;
+      letter-spacing: 1.6px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 400;
+      fill: #CBD5E1;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      fill: #93C5FD;
+    }
+  </style>
 
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="60%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#0D1B2A" />
+    </linearGradient>
+
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="65%" stop-color="#F3E5AB" />
+      <stop offset="100%" stop-color="#4169E1" />
+    </linearGradient>
+
+    <radialGradient id="glow" cx="88%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#4169E1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0A192F" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="208" rx="14" fill="url(#cardBg)" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="208" rx="14" fill="url(#glow)" />
+
+  
+  <g fill="#D4AF37" fill-opacity="0.25">
+    <circle cx="750" cy="36" r="2" /><circle cx="770" cy="36" r="2" /><circle cx="790" cy="36" r="2" /><circle cx="810" cy="36" r="2" />
+    <circle cx="750" cy="54" r="2" /><circle cx="770" cy="54" r="2" /><circle cx="790" cy="54" r="2" /><circle cx="810" cy="54" r="2" />
+    <circle cx="750" cy="72" r="2" /><circle cx="770" cy="72" r="2" /><circle cx="790" cy="72" r="2" /><circle cx="810" cy="72" r="2" />
+  </g>
+
+  
+  <rect x="44" y="32" width="215" height="26" rx="13" fill="#4169E1" fill-opacity="0.2" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1" />
+  <text x="151.5" y="49" class="badge-text" text-anchor="middle">AI &amp; SOFTWARE ENGINEER</text>
+
+  
+  <text x="44" y="104" class="title">Muyiwa Obadara</text>
+
+  
+  <text x="44" y="136" class="subtitle">Building and deploying AI systems that solve real problems — from first conversation to production.</text>
+
+  
+  <rect x="44" y="158" width="762" height="2" rx="1" fill="url(#goldAccent)" />
+
+  
+  <text x="44" y="184" class="tag">LLM Applications  •  Backend &amp; APIs  •  Cloud &amp; Deployment  •  Applied ML  •  Computer Vision</text>
+</svg>
