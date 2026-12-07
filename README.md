@@ -29,18 +29,30 @@ Building and deploying AI systems that solve real problems for real users, from 
 
 ## GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mobadara&show_icons=true&hide_border=true&bg_color=0d1117&title_color=D4AF37&icon_color=4169E1&text_color=e6f1ff" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobadara&layout=compact&hide_border=true&bg_color=0d1117&title_color=D4AF37&text_color=e6f1ff" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mobadara&theme=dark&background=0d1117&ring=D4AF37&fire=4169E1&currStreakLabel=D4AF37" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mobadara&bg_color=0d1117&color=e6f1ff&line=D4AF37&point=4169E1&area=true&hide_border=true" alt="GitHub activity graph" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="./profile-summary-card-output/default/0-profile-details.svg" width="100%" alt="Profile Details" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./profile-summary-card-output/default/1-repos-per-language.svg" width="49%" alt="Repos per Language" />
+      <img src="./profile-summary-card-output/default/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./profile-summary-card-output/default/3-stats.svg" width="49%" alt="GitHub Stats" />
+      <img src="./profile-summary-card-output/default/4-productive-time.svg" width="49%" alt="Productive Time" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./profile-summary-card-output/streak.svg" width="75%" alt="Contribution Streak" />
+    </td>
+  </tr>
+</table>
 
 ---
 
