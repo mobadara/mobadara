@@ -1,8 +1,5 @@
 <img src="./header.svg" width="100%" alt="Muyiwa Obadara - AI & Software Engineer" />
 
-# Muyiwa Obadara
-
-**AI Engineer | Software Engineer | Data Scientist**
 
 Building and deploying intelligent software systems that solve real-world problems. Interested in AI engineering, LLM applications, machine learning, and scalable backend architecture.
 
