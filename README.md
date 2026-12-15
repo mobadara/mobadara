@@ -5,6 +5,8 @@ Building and deploying intelligent software systems that solve real-world proble
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mobadara.dev-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=0A192F)](https://mobadara.dev)
 
+[![DevConnect](https://devconnectplatform.com/api/badge/mobadara)](https://devconnectplatform.com/u/mobadara?ref=badge)
+
 ---
 
 ## Core Focus
